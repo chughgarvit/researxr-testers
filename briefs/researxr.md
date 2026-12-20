@@ -47,24 +47,25 @@ a conference by searching for it, confirm your registration, and then get its pr
 venue map, chats and more. You are testing it for ICDCN 2027 (4-7 January 2027, NITK Surathkal, India;
 times are India time). The data is the real conference programme on the live server.
 
-Signing up
-- Create an account with your persona's test e-mail (`success+<persona>@simulator.amazonses.com`) and a
-  password of at least 12 characters, for example `Tester-<persona>-2027`. There is NO e-mail code: the
-  server cannot send e-mail yet, so the app should let you straight in. If it asks for a code, that is a finding.
+Signing in
+- Sign in with the test e-mail and password in your goal. Do NOT create a new account: sign-up now
+  needs an e-mail code you cannot read. You may open the sign-up screen to check it looks right, then go back.
 - Then search for "ICDCN" and join ICDCN 2027 with the registration ID in your goal. Each ID works once.
   Also try a search that should match nothing (like "zzqx"): it must not show ICDCN.
 
 ## What to check
 1. First launch, sign-up, finding and joining ICDCN 2027.
 2. The persona's goal (personas.json, `goal`).
-3. Correctness against what a conference app must get right: session times in India time, the right
+3. The researcher page: open a keynote speaker, a panel moderator and a paper presenter. Check their
+   talks and papers here, roles, links, "open to", message / request a meeting / save / note actions.
+4. Correctness against what a conference app must get right: session times in India time, the right
    day, the hall and floor of each session (parallel sessions marked A are in the Seminar Hall, B in the
    Senate Hall), speaker names and photos, keynote titles. Note anything inconsistent between two screens.
-4. The event's look: the ICDCN logo and the lighthouse photo should appear on the event card and the
+5. The event's look: the ICDCN logo and the lighthouse photo should appear on the event card and the
    event home; sponsors should be easy to find. A blank card or a missing logo is a finding.
-5. Layout on THIS device: cut text, buttons hidden by the keyboard, notch or home bar, large text, dark mode.
-6. Empty and error states: empty lists, wrong input, a search with no result.
-7. Accessibility (see `screen.py`'s accessibility check line).
+6. Layout on THIS device: cut text, buttons hidden by the keyboard, notch or home bar, large text, dark mode.
+7. Empty and error states: empty lists, wrong input, a search with no result.
+8. Accessibility (see `screen.py`'s accessibility check line).
 
 Out of scope: organiser and volunteer tools (you are an attendee), the camera (badge scanning), AR
 navigation, and deleting your account. Be polite in anything you post: other people can read it.

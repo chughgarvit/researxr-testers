@@ -3,7 +3,7 @@
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
-    "goal": "First time at ICDCN. Create an account, find ICDCN 2027 with the event search, join it with your registration ID QA-ANNA-592340, then plan Day 2 (5 January): star the keynote and two technical sessions, and check where each one is (hall and floor).",
+    "goal": "First time at ICDCN. Create an account, find ICDCN 2027 with the event search, join it with your registration ID QA-ANNA-683F6B, then plan Day 2 (5 January): star the keynote and two technical sessions, and check where each one is (hall and floor). Your test account: sign in (do not create an account) with e-mail success+anna@simulator.amazonses.com and password Qa-anna-4zQs3bKa. These are throwaway test credentials.",
     "locale": "en-GB",
     "geo": [
       51.5072,
@@ -21,7 +21,7 @@
     "id": "malik",
     "platform": "android",
     "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
-    "goal": "Networking. Join ICDCN 2027 with registration ID QA-MALIK-47DD7B, then find who is speaking about distributed algorithms, open a speaker, and send a message in the community or a session chat. Skip anything optional.",
+    "goal": "Networking. Join ICDCN 2027 with registration ID QA-MALIK-6A1F41, then find who is speaking about distributed algorithms, open a speaker, and send a message in the community or a session chat. Skip anything optional. Your test account: sign in (do not create an account) with e-mail success+malik@simulator.amazonses.com and password Qa-malik-5IcSv7G-. These are throwaway test credentials.",
     "locale": "en-IN",
     "geo": [
       40.7128,
@@ -76,7 +76,7 @@
     "id": "grace",
     "platform": "android",
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
-    "goal": "Read everything at 200% text. Join ICDCN 2027 with registration ID QA-GRACE-C05264, then read a keynote's abstract and bio, the sponsors, the venue and travel information, and an announcement. Report any cut or overlapping text.",
+    "goal": "Read everything at 200% text. Join ICDCN 2027 with registration ID QA-GRACE-146B73, then read a keynote's abstract and bio, the sponsors, the venue and travel information, and an announcement. Report any cut or overlapping text. Your test account: sign in (do not create an account) with e-mail success+grace@simulator.amazonses.com and password Qa-grace-SCiI8TN7. These are throwaway test credentials.",
     "locale": "en-US",
     "geo": [
       41.8781,
@@ -95,7 +95,7 @@
     "id": "lucia",
     "platform": "android",
     "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
-    "goal": "Organiser's helper on a tablet. Join ICDCN 2027 with registration ID QA-LUCIA-B71174, then judge the tablet layout of the programme, speakers, venue map and sponsors.",
+    "goal": "Organiser's helper on a tablet. Join ICDCN 2027 with registration ID QA-LUCIA-D2DF38, then judge the tablet layout of the programme, speakers, venue map and sponsors. Your test account: sign in (do not create an account) with e-mail success+lucia@simulator.amazonses.com and password Qa-lucia-UEmH4vaK. These are throwaway test credentials.",
     "locale": "es-ES",
     "geo": [
       40.4168,
@@ -113,7 +113,7 @@
     "id": "ravi",
     "platform": "android",
     "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
-    "goal": "English is not his first language. Join ICDCN 2027 with registration ID QA-RAVI-122CF6, then find out when and where his paper session (Session 2B, Day 2 afternoon) is and how to get there on campus.",
+    "goal": "English is not his first language. Join ICDCN 2027 with registration ID QA-RAVI-37D574, then find out when and where his paper session (Session 2B, Day 2 afternoon) is and how to get there on campus. Your test account: sign in (do not create an account) with e-mail success+ravi@simulator.amazonses.com and password Qa-ravi-MI3Erx-d. These are throwaway test credentials.",
     "locale": "en-IN",
     "geo": [
       28.6139,
@@ -186,7 +186,7 @@
     "id": "clara",
     "platform": "ios",
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
-    "goal": "Join ICDCN 2027 with registration ID QA-CLARA-547254, explore everything an attendee would use, and judge whether the app is better than the conference website.",
+    "goal": "Join ICDCN 2027 with registration ID QA-CLARA-387ADA, explore everything an attendee would use, and judge whether the app is better than the conference website. Your test account: sign in (do not create an account) with e-mail success+clara@simulator.amazonses.com and password Qa-clara-k0BZCkYN. These are throwaway test credentials.",
     "locale": "fr-FR",
     "geo": [
       48.8566,
@@ -220,7 +220,7 @@
     "id": "noah",
     "platform": "ios",
     "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
-    "goal": "Between two meetings. Join ICDCN 2027 with registration ID QA-NOAH-830996 and find what is on right now and next in the Seminar Hall on Day 3, then star the best paper session.",
+    "goal": "Between two meetings. Join ICDCN 2027 with registration ID QA-NOAH-D74DDC and find what is on right now and next in the Seminar Hall on Day 3, then star the best paper session. Your test account: sign in (do not create an account) with e-mail success+noah@simulator.amazonses.com and password Qa-noah-GI-c4snt. These are throwaway test credentials.",
     "locale": "en-US",
     "geo": [
       30.2672,
@@ -237,7 +237,7 @@
     "id": "yuki",
     "platform": "ios",
     "profile": "Student, 20, reads Japanese, dark mode, expects a polished app.",
-    "goal": "Dark mode. Join ICDCN 2027 with registration ID QA-YUKI-B1F52A, explore the event home, speakers with photos, organisers, sponsors and the agenda, and decide whether she would recommend it.",
+    "goal": "Dark mode. Join ICDCN 2027 with registration ID QA-YUKI-F5CE20, explore the event home, speakers with photos, organisers, sponsors and the agenda, and decide whether she would recommend it. Your test account: sign in (do not create an account) with e-mail success+yuki@simulator.amazonses.com and password Qa-yuki-wAxatQ2_. These are throwaway test credentials.",
     "locale": "ja-JP",
     "geo": [
       34.6937,
@@ -288,7 +288,7 @@
     "id": "sven",
     "platform": "ios",
     "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
-    "goal": "Largest text size on a small phone. Join ICDCN 2027 with registration ID QA-SVEN-91A458, then complete: star one keynote, open its room, open the sponsors. Every button must stay readable and reachable.",
+    "goal": "Largest text size on a small phone. Join ICDCN 2027 with registration ID QA-SVEN-9529E6, then complete: star one keynote, open its room, open the sponsors. Every button must stay readable and reachable. Your test account: sign in (do not create an account) with e-mail success+sven@simulator.amazonses.com and password Qa-sven-aE7XKF0Q. These are throwaway test credentials.",
     "locale": "sv-SE",
     "geo": [
       59.3293,
@@ -424,7 +424,7 @@
     "id": "priya",
     "platform": "android",
     "profile": "PhD student from Bengaluru presenting a full paper at ICDCN 2027; uses her phone for everything at conferences.",
-    "goal": "Create an account, find ICDCN 2027, join with registration ID QA-PRIYA-52483D. Find her own session (Session 1A, Distributed Graph Algorithms), add it to her agenda, find the hall on the venue map, and check the badge.",
+    "goal": "find ICDCN 2027, join with registration ID QA-PRIYA-B9F99B. Find her own session (Session 1A, Distributed Graph Algorithms), add it to her agenda, find the hall on the venue map, and check the badge. Your test account: sign in (do not create an account) with e-mail success+priya@simulator.amazonses.com and password Qa-priya-pqMDm82x. These are throwaway test credentials.",
     "locale": "en-IN",
     "geo": [
       40.7128,
